@@ -121,6 +121,8 @@ def load_subset_trials(coco_id_by_trial, cat, negcat=False):
         return subset_idx
 
 
+# def apply_mask_to_trials(coco_id_by_trial, mask):
+
 def find_trial_indexes(subj, cat="person", output_dir="output"):
     coco_id = np.load("%s/coco_ID_of_repeats_subj%02d.npy" % (output_dir, subj))
 
